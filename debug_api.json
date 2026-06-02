@@ -1,0 +1,261 @@
+{
+  "_id": "6a1ef622ee62c203e8571ef9",
+  "users": [
+    {
+      "username": "逢甲小明@o365.fcu.edu.tw",
+      "nickname": "逢甲小明",
+      "password": "123",
+      "role": "user",
+      "points": 150,
+      "carbon_credits": 25.5,
+      "status": "approved"
+    },
+    {
+      "username": "逢甲阿伯便當",
+      "password": "123",
+      "role": "merchant",
+      "points": 0,
+      "carbon_credits": 0,
+      "status": "approved"
+    },
+    {
+      "username": "逢甲滷味王",
+      "password": "123",
+      "role": "merchant",
+      "points": 0,
+      "carbon_credits": 0,
+      "status": "approved"
+    },
+    {
+      "username": "巷口紅豆餅",
+      "password": "123",
+      "role": "merchant",
+      "points": 0,
+      "carbon_credits": 0,
+      "status": "approved"
+    },
+    {
+      "username": "永續健康餐盒",
+      "password": "123",
+      "role": "merchant",
+      "points": 0,
+      "carbon_credits": 0,
+      "status": "approved"
+    },
+    {
+      "username": "逢甲健康蔬食",
+      "password": "123",
+      "role": "merchant",
+      "points": 0,
+      "carbon_credits": 0,
+      "status": "approved"
+    },
+    {
+      "username": "福星鐵板燒",
+      "password": "123",
+      "role": "merchant",
+      "points": 0,
+      "carbon_credits": 0,
+      "status": "approved"
+    },
+    {
+      "username": "夜市日式串燒",
+      "password": "123",
+      "role": "merchant",
+      "points": 0,
+      "carbon_credits": 0,
+      "status": "approved"
+    },
+    {
+      "username": "admin",
+      "password": "123",
+      "role": "admin",
+      "points": 0,
+      "carbon_credits": 0,
+      "status": "approved"
+    },
+    {
+      "username": "臭全牛排",
+      "password": "123",
+      "role": "merchant",
+      "points": 0,
+      "carbon_credits": 0,
+      "nickname": "臭全牛排",
+      "status": "approved"
+    },
+    {
+      "username": "d1420409@o365.fcu.edu.tw",
+      "password": "123",
+      "role": "user",
+      "points": 0,
+      "carbon_credits": 0,
+      "nickname": "漢聲勢給",
+      "status": "approved"
+    }
+  ],
+  "stores": [
+    {
+      "id": 1,
+      "name": "逢甲阿伯便當",
+      "address": "逢甲路20巷",
+      "lat": 24.18,
+      "lng": 120.648,
+      "food_boxes": [
+        {
+          "id": 101,
+          "name": "招牌排骨飯 (即期)",
+          "quantity": 3,
+          "price": 80,
+          "pickup_time": "19:00 - 20:00"
+        },
+        {
+          "id": 102,
+          "name": "雞腿飯 (即期)",
+          "quantity": 1,
+          "price": 95,
+          "pickup_time": "19:00 - 20:00"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "永續健康餐盒",
+      "address": "文華路100號",
+      "lat": 24.177,
+      "lng": 120.645,
+      "food_boxes": [
+        {
+          "id": 103,
+          "name": "舒肥雞胸餐 (即期)",
+          "quantity": 5,
+          "price": 120,
+          "pickup_time": "20:00 - 21:00"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "逢甲滷味王",
+      "address": "福星路300號",
+      "lat": 24.181,
+      "lng": 120.6475,
+      "food_boxes": [
+        {
+          "id": 104,
+          "name": "綜合滷味拼盤 (即期)",
+          "quantity": 8,
+          "price": 50,
+          "pickup_time": "21:30 - 23:00"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "巷口紅豆餅",
+      "address": "文華路71巷",
+      "lat": 24.1765,
+      "lng": 120.646,
+      "food_boxes": [
+        {
+          "id": 105,
+          "name": "爆漿奶油餅 3入 (打烊前)",
+          "quantity": 10,
+          "price": 30,
+          "pickup_time": "21:00 - 22:00"
+        },
+        {
+          "id": 106,
+          "name": "紅豆餅 2入 (打烊前)",
+          "quantity": 4,
+          "price": 20,
+          "pickup_time": "21:00 - 22:00"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "逢甲健康蔬食",
+      "address": "福星路100號",
+      "lat": 24.1795,
+      "lng": 120.6445,
+      "food_boxes": [
+        {
+          "id": 107,
+          "name": "招牌鮮蔬便當 (即期)",
+          "quantity": 4,
+          "price": 70,
+          "pickup_time": "19:30 - 20:30"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "福星鐵板燒",
+      "address": "福星路200號",
+      "lat": 24.1815,
+      "lng": 120.6465,
+      "food_boxes": [
+        {
+          "id": 108,
+          "name": "菲力牛排套餐 (打烊前)",
+          "quantity": 2,
+          "price": 150,
+          "pickup_time": "22:00 - 23:00"
+        },
+        {
+          "id": 109,
+          "name": "鐵板豆腐餐盒",
+          "quantity": 3,
+          "price": 50,
+          "pickup_time": "22:00 - 23:00"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "夜市日式串燒",
+      "address": "文華路50號",
+      "lat": 24.178,
+      "lng": 120.647,
+      "food_boxes": [
+        {
+          "id": 110,
+          "name": "綜合串燒福袋 (即期)",
+          "quantity": 5,
+          "price": 100,
+          "pickup_time": "23:30 - 00:30"
+        }
+      ]
+    }
+  ],
+  "orders": [],
+  "reviews": [
+    {
+      "id": 1,
+      "storeId": 1,
+      "username": "逢甲小明@o365.fcu.edu.tw",
+      "nickname": "逢甲小明",
+      "rating": 5,
+      "comment": "阿伯的排骨飯超有誠意，份量很大！",
+      "date": "2026-05-24"
+    },
+    {
+      "id": 2,
+      "storeId": 2,
+      "username": "環保小尖兵@o365.fcu.edu.tw",
+      "nickname": "環保小尖兵",
+      "rating": 4,
+      "comment": "雞胸肉很嫩，可惜配菜有點冷掉，但還是很推。",
+      "date": "2026-05-25"
+    },
+    {
+      "id": 3,
+      "storeId": 3,
+      "username": "逢甲小明@o365.fcu.edu.tw",
+      "nickname": "逢甲小明",
+      "rating": 5,
+      "comment": "滷味超讚，打烊前的組合超划算！",
+      "date": "2026-05-25"
+    }
+  ]
+}
